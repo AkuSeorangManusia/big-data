@@ -1,0 +1,26 @@
+transaksi_id,pelanggan_id,nama_pelanggan,produk,kategori,jumlah,harga,tanggal
+T001,P001,Andi,Laptop,Elektronik,1,12000000,2025-01-10
+T002,P001,Andi,Mouse,Elektronik,1,150000,2025-01-10
+T003,P001,Andi,Keyboard,Elektronik,1,300000,2025-01-10
+T004,P002,Budi,Smartphone,Elektronik,1,5000000,2025-01-11
+T005,P002,Budi,Case HP,Aksesoris,1,50000,2025-01-11
+T006,P002,Budi,Headphone,Elektronik,1,200000,2025-01-11
+T007,P003,Citra,Buku Python,Buku,2,150000,2025-01-12
+T008,P003,Citra,Buku Data Science,Buku,1,200000,2025-01-12
+T009,P004,Dewi,Laptop,Elektronik,1,12000000,2025-01-13
+T010,P004,Dewi,Tas Laptop,Aksesoris,1,250000,2025-01-13
+T011,P005,Eko,Mouse,Elektronik,2,150000,2025-01-14
+T012,P005,Eko,Mousepad,Aksesoris,1,75000,2025-01-14
+T013,P006,Fitri,Smartphone,Elektronik,1,5000000,2025-01-15
+T014,P006,Fitri,Headphone,Elektronik,1,200000,2025-01-15
+T015,P006,Fitri,Power Bank,Elektronik,1,300000,2025-01-15
+T016,P007,Gina,Buku Python,Buku,1,150000,2025-01-16
+T017,P007,Gina,Buku Machine Learning,Buku,1,250000,2025-01-16
+T018,P008,Hadi,Laptop,Elektronik,1,12000000,2025-01-17
+T019,P008,Hadi,Mouse,Elektronik,1,150000,2025-01-17
+T020,P008,Hadi,Tas Laptop,Aksesoris,1,250000,2025-01-17
+T021,P009,Indah,Keyboard,Elektronik,1,300000,2025-01-18
+T022,P009,Indah,Mouse,Elektronik,1,150000,2025-01-18
+T023,P010,Joko,Smartphone,Elektronik,1,5000000,2025-01-19
+T024,P010,Joko,Case HP,Aksesoris,1,50000,2025-01-19
+T025,P010,Joko,Headphone,Elektronik,1,200000,2025-01-19    
